@@ -42,7 +42,7 @@ This is used to prevent blocks being placed on top of each other. It is the X,Y 
 Each block needs an entrance. This tells Mundusform which tileset this piece can connect to.
 There is also an Offset here that is the position of the entrance, however it is suggested to leave it as 0,0,0.
 
-#formlist
+# Form list
 ```json
     [
         ["Skyrim.esm",348439,0,0,0,0,0,0,100]
@@ -65,6 +65,10 @@ Finally is the scale of the object in percentage.
         [0,256,0,128]
     ],
 ```
+The navmesh is defined as a series of tiles which are connected by Mundusform on build.
+It is X,Y,Z and Tile size. A tiles position is the centre of the tile.
+
+It is suggested that you use only one tile size for a tileset as Mundusform may fail to connect tiles of different sizes. There is a backlog item to use a smaller standard size for the tiles
 
 # Exits
 ```json
@@ -72,3 +76,15 @@ Finally is the scale of the object in percentage.
         ["DweFacadeHallSm1way01",0,512,0,128,0]
     ]
 ```
+
+Exits mark where blocks can be attached to this block. In this example we have a straight corridor so we can attach a block 512 units forward in the Y axis.
+
+We have the entrance type that the exit needs, the X,Y,Z position, the tile size and the bearing.
+
+Blocks in Mundus will be rotated for you based on the bearing. For example a corner turning right will have an exit like this:
+```json
+["DweHallBg1way01",768,0,0,128,90]
+```
+This tells Mundus that the block attached to this exit should be turned 90 degrees. This turning applies to all forms, navmesh and the exits.
+
+This means that we can build all our blocks with an entrance at 0,0,0 and facing north (positive Y) and Mundus will handle the rotations for us.
