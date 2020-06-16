@@ -82,6 +82,8 @@ Exits mark where blocks can be attached to this block. In this example we have a
 
 We have the entrance type that the exit needs, the X,Y,Z position, the tile size and the bearing.
 
+A block can have a different entrance and exit types. This allows a transition from cave to dwemer for example. 
+
 Blocks in Mundus will be rotated for you based on the bearing. For example a corner turning right will have an exit like this:
 ```json
 ["DweHallBg1way01",768,0,0,128,90]
