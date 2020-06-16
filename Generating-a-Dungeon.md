@@ -1,4 +1,4 @@
-1. The Mundus tool bench is just outside the gates of Whiterun. Collect the Capture Area power from it.
+1. The Mundusform tool bench is just outside the gates of Whiterun. Collect the Capture Area power from it.
 
 2. Use the Pillar to spawn a new Dungeon.
 
